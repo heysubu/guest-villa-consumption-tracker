@@ -30,17 +30,17 @@ A comprehensive Excel-based consumption tracking system for guest villas and hos
 ## 📸 System Screenshots
 
 ### Monthly Consumption Summary Dashboard
-<img width="1259" height="693" alt="1" src="./screenshots/Fig2_Monthly_Consumption_Summary_Dashboard_.png" />
+<img width="1259" height="693" alt="1" src="https://github.com/user-attachments/assets/fc930fc8-384f-4cc5-accb-f808cadb20a8" />
 
 *Complete monthly summary dashboard showing grocery, bottle, and hookah consumption with usage amounts, closing stock calculations, and monthly trends chart comparing consumption across quarters.*
 
 ### Grocery Purchase Order Tracking
-<img width="1281" height="733" alt="2" src="./screenshots/Fig3_Comprehensive_grocery_purchase_trackin.png" />
+<img width="1281" height="733" alt="2" src="https://github.com/user-attachments/assets/ec39fda9-c216-4313-bee9-f08db1bf97b7" />
 
 *Comprehensive grocery purchase tracking sheet for recording all daily grocery purchases with invoice details, shop information, units, rates, and automatic daily consumption tallying system.*
 
 ### Bottle & Alcoholic Beverages Consumption
-<img width="1258" height="709" alt="3" src="./screenshots/Fig1_Detailed_bottle_consumption_tracking_f.png" />
+<img width="1258" height="709" alt="3" src="https://github.com/user-attachments/assets/cf314b9b-786e-4437-9fb3-6e93eef3b5dc" />
 
 *Detailed bottle consumption tracking for beers, whisky, and other beverages with invoice-level tracking, daily usage recording, and automatic closing stock & amount calculations.*
 
@@ -383,8 +383,3 @@ MIT License - Free to use and modify
 **⭐ If this helps your hospitality business, please star this repository!**
 
 **💬 Questions? Open an issue and I'll help you get started!**
-
-
-<img width="1259" height="693" alt="Fig2_Monthly_Consumption_Summary_Dashboard_" src="https://github.com/user-attachments/assets/fc930fc8-384f-4cc5-accb-f808cadb20a8" />
-<img width="1258" height="709" alt="Fig1_Detailed_bottle_consumption_tracking_f" src="https://github.com/user-attachments/assets/cf314b9b-786e-4437-9fb3-6e93eef3b5dc" />
-<img width="1281" height="733" alt="Fig3_Comprehensive_grocery_purchase_trackin" src="https://github.com/user-attachments/assets/ec39fda9-c216-4313-bee9-f08db1bf97b7" />
